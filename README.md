@@ -1,5 +1,11 @@
 # notion-to-markdown-action
 
+> [!WARNING]
+> This action is no longer maintained. No further updates, including security fixes, are planned.
+> You can keep using `v0`, but it may stop working if GitHub Actions or the Notion API changes. Feel free to fork it.
+>
+> このアクションの保守は終了しました。今後、セキュリティ修正を含む更新の予定はありません。
+
 [![build-test](https://github.com/ega4432/notion-to-markdown-action/actions/workflows/test.yml/badge.svg)](https://github.com/ega4432/notion-to-markdown-action/actions/workflows/test.yml)
 [![Check dist/](https://github.com/ega4432/notion-to-markdown-action/actions/workflows/check-dist.yml/badge.svg)](https://github.com/ega4432/notion-to-markdown-action/actions/workflows/check-dist.yml)
 [![auto-merge](https://github.com/ega4432/notion-to-markdown-action/actions/workflows/auto-merge.yml/badge.svg)](https://github.com/ega4432/notion-to-markdown-action/actions/workflows/auto-merge.yml)
