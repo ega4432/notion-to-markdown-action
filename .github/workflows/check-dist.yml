@@ -73,5 +73,6 @@ jobs:
         if: ${{ github.event_name == 'pull_request' && steps.diff.outcome == 'failure' }}
         run: |
           git add dist/
-          git commit --author=. -m '[github-action] Automatically update dist'
+          # NOTE: [dependabot skip] を付けると、この commit があっても Dependabot が rebase できる
+          git commit --author=. -m '[github-action] Automatically update dist [dependabot skip]'
           git push
